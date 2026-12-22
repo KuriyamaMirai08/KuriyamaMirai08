@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="24" viewBox="0 0 840 24" fill="none" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-l" x1="20" y1="0" x2="394" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8FA8E0" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#6B8AD6" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="div-r" x1="446" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B8AD6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#8FA8E0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="11.3" width="374" height="1.4" rx="0.7" fill="url(#div-l)"/>
+  <rect x="446" y="11.3" width="374" height="1.4" rx="0.7" fill="url(#div-r)"/>
+  <!-- Rhodes cyan + hydrangea diamond motif -->
+  <g transform="translate(420, 12)">
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#E8F6F8" stroke="#33A6B8" stroke-width="1.4"/>
+    <circle cx="-13" cy="0" r="2" fill="#7D8EE0" opacity="0.75"/>
+    <circle cx="13" cy="0" r="2" fill="#7D8EE0" opacity="0.75"/>
+  </g>
+</svg>
